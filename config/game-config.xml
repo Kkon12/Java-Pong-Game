@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<gameConfig>
+  <hostName>localhost</hostName>
+  <playerOneServerPort>8001</playerOneServerPort>
+  <playerTwoServerPort>8002</playerTwoServerPort>
+  <rmiPort>1099</rmiPort>
+  <networkPollMs>16</networkPollMs>
+</gameConfig>
